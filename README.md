@@ -1,5 +1,7 @@
 # Organizador de Rotas — Rota Escolar
 
+App: https://mariahlins.github.io/organizador-rotas/
+
 PWA para transporte escolar (turnos manhã e tarde): cadastro das crianças, rota do dia exportada para o Google Maps, avisos aos pais pelo WhatsApp e controle de mensalidades.
 
 ## Funcionalidades
